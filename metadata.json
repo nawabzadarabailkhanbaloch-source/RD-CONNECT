@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix RD Social",
+  "description": "All-in-one social media app combining feeds, stories, vertical reels, communities, and direct messaging with dark and light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
